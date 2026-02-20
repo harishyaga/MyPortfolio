@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #141e30, #243b55);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.navbar-brand {
+  font-size: 22px;
+}
